@@ -1,0 +1,8 @@
+{
+  "name": "ground-state-foundry-voice-models",
+  "version": "1.0.0",
+  "description": "Stream audio to Ground State Foundry's live voice models: accent conversion in the same voice, phone audio to 48 kHz, keep only the voice at the microphone.",
+  "mcpServers": {
+    "ground-state-foundry": { "httpUrl": "https://api.groundstatefoundry.com/mcp" }
+  }
+}

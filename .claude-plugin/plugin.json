@@ -1,0 +1,10 @@
+{
+  "name": "voice-models",
+  "description": "Stream audio to Ground State Foundry's live voice models: accent conversion in the same voice (Ant Flash), phone audio to 48 kHz (Audio Upscaler), keep only the voice at the microphone (Nearfield).",
+  "version": "1.0.0",
+  "author": { "name": "Ground State Foundry", "email": "hello@groundstatefoundry.com", "url": "https://groundstatefoundry.com" },
+  "homepage": "https://groundstatefoundry.com/models/skill",
+  "repository": "https://github.com/Ground-State-Foundry/voice-skill",
+  "license": "MIT",
+  "keywords": ["audio", "voice", "accent", "speech", "real-time", "noise"]
+}

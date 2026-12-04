@@ -1,0 +1,15 @@
+{
+  "name": "ground-state-foundry",
+  "owner": { "name": "Ground State Foundry", "email": "hello@groundstatefoundry.com" },
+  "metadata": { "description": "Ground State Foundry's real-time voice models, for AI agents." },
+  "plugins": [
+    {
+      "name": "voice-models",
+      "source": "./",
+      "description": "Stream audio to Ground State Foundry's live voice models: accent conversion in the same voice (Ant Flash), phone audio to 48 kHz (Audio Upscaler), keep only the voice at the microphone (Nearfield).",
+      "version": "1.0.0",
+      "category": "audio",
+      "homepage": "https://groundstatefoundry.com/models/skill"
+    }
+  ]
+}

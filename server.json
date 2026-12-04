@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Ground-State-Foundry/voice-models",
+  "title": "Ground State Foundry voice models",
+  "description": "How to use live voice models: accent conversion, 48 kHz phone audio, voice isolation.",
+  "repository": { "url": "https://github.com/Ground-State-Foundry/voice-skill", "source": "github" },
+  "websiteUrl": "https://groundstatefoundry.com/models/skill",
+  "version": "1.0.0",
+  "remotes": [ { "type": "streamable-http", "url": "https://api.groundstatefoundry.com/mcp" } ]
+}
