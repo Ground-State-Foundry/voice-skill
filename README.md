@@ -52,6 +52,18 @@ script. Listed in the [MCP Registry](https://registry.modelcontextprotocol.io) a
 claude mcp add --transport http ground-state-foundry https://api.groundstatefoundry.com/mcp
 ```
 
+## Data and privacy
+
+Using the skill sends data only to Ground State Foundry, at two addresses:
+
+- `api.groundstatefoundry.com`: sign-up (your email address), account, usage and credit requests, and the MCP server.
+- `stream.groundstatefoundry.com`: the audio you choose to stream, and the model's output coming back.
+
+Audio is processed in memory and never stored. We keep the account's email and a usage log (per stream: model,
+options, seconds, cost; per request: time, endpoint, IP address, client name) for up to 400 days. Nothing is sent
+anywhere else, and the skill runs nothing in the background: the agent runs the script when you ask it to. Account
+deletion: hello@groundstatefoundry.com.
+
 ## Contact
 
 hello@groundstatefoundry.com · more streams at once, on-premises deployment, other models.
