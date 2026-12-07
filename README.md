@@ -9,13 +9,13 @@ from your AI agent. Audio goes in as it is spoken, and what each person should h
 | Audio Upscaler | phone-band speech → full-band 48 kHz | live |
 | Ant Flash (American, Arabic) | Indian English → American or Arabic-accented English, same voice | live |
 | Live accent conversion | the agent's accent changes on the call; the customer hears the new accent | early access |
-| Call Translate | agent and customer each speak their own language, more than 70 languages | early access |
+| Call Translate | agent and customer each speak their own language, more than 70 languages | live: $0.08 / min two-way |
 | Lisn | AI voice agent on your website or phone line | early access |
 
 Connections, live for every account: the v1 stream API, the v2 session protocol (the models and `echo`) and the
 WebSocket platform adapters (Twilio, Telnyx, Plivo, Vonage, Exotel, Asterisk WebSocket channel, FreeSWITCH
-mod_audio_fork; Pipecat over v2). Early access (email hello@groundstatefoundry.com): live accent conversion, Call
-Translate and Lisn on the phone. On request: Asterisk AudioSocket, a SIP extension on your PBX and a browser extension
+mod_audio_fork; Pipecat over v2), with the models and Call Translate. Early access (email hello@groundstatefoundry.com):
+live accent conversion and Lisn on the phone. On request: one-way Call Translate, Asterisk AudioSocket, a SIP extension on your PBX and a browser extension
 for web-based contact centres.
 
 Sign up with your email from the terminal and get **$20 of free credit** (90 days). Prices, per minute of audio, come
