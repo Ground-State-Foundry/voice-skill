@@ -1,15 +1,20 @@
 {
   "name": "ground-state-foundry",
-  "owner": { "name": "Ground State Foundry", "email": "hello@groundstatefoundry.com" },
-  "metadata": { "description": "Ground State Foundry's real-time voice models, for AI agents." },
+  "owner": {
+    "name": "Ground State Foundry",
+    "email": "hello@groundstatefoundry.com"
+  },
+  "metadata": {
+    "description": "Ground State Foundry's real-time voice products, for AI agents."
+  },
   "plugins": [
     {
       "name": "voice-models",
       "source": "./",
-      "description": "Stream audio to Ground State Foundry's live voice models: accent conversion in the same voice (Ant Flash), phone audio to 48 kHz (Audio Upscaler), keep only the voice at the microphone (Nearfield).",
-      "version": "1.0.0",
+      "description": "Connect Ground State Foundry's real-time voice products to any phone system or app: Nearfield, Audio Upscaler, Ant Flash accent conversion in the same voice, live accent conversion on calls, Call Translate and the Lisn voice agent, over WebSocket, platform adapters, a SIP extension or a browser extension.",
+      "version": "2.0.0",
       "category": "audio",
-      "homepage": "https://groundstatefoundry.com/models/skill"
+      "homepage": "https://groundstatefoundry.com/skills"
     }
   ]
 }

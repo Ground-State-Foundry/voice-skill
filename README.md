@@ -1,22 +1,34 @@
-# Ground State Foundry voice models: agent skill and MCP server
+# Ground State Foundry voice products: agent skill and MCP server
 
-Use [Ground State Foundry](https://groundstatefoundry.com)'s real-time voice models from your AI agent. Audio goes in
-over a live stream and the model's output comes back as it is made:
+Connect [Ground State Foundry](https://groundstatefoundry.com)'s real-time voice products to any phone system or app,
+from your AI agent. Audio goes in as it is spoken, and what each person should hear comes back as it is made.
 
-| model | what it does | price |
+| product | what it does | status |
 |---|---|---|
-| Ant Flash (American) | Indian English → American English accent, same voice | $0.009 / min |
-| Ant Flash (Arabic) | Indian English → Arabic-accented English, same voice | $0.009 / min |
-| Audio Upscaler | phone-band speech → full-band 48 kHz | $0.004 / min |
-| Nearfield | keeps only the voice nearest the microphone | $0.003 / min |
+| Nearfield | keeps only the voice nearest the microphone | live |
+| Audio Upscaler | phone-band speech → full-band 48 kHz | live |
+| Ant Flash (American, Arabic) | Indian English → American or Arabic-accented English, same voice | live |
+| Live accent conversion | the agent's accent changes on the call; the customer hears the new accent | early access |
+| Call Translate | agent and customer each speak their own language, more than 70 languages | early access |
+| Lisn | AI voice agent on your website or phone line | early access |
 
-Sign up with your email from the terminal and get **$20 of free credit**. No dashboard: your agent does it with curl
-and one Python script. The full guide is [SKILL.md](skills/ground-state-foundry-voice-models/SKILL.md), also at
-[groundstatefoundry.com/models/skill](https://groundstatefoundry.com/models/skill).
+Connections: the v1 stream API (live, every account), and in early access the v2 session protocol, platform adapters
+(Twilio, Telnyx, Plivo, Vonage, Exotel, Asterisk, FreeSWITCH, Pipecat), a SIP extension on your PBX and a browser
+extension for web-based contact centres. Early-access products need your account switched on: write to
+hello@groundstatefoundry.com. Meanwhile, or without early access, prototype with the v1 stream API.
+
+Sign up with your email from the terminal and get **$20 of free credit** (90 days). Prices, per minute of audio, come
+live from `GET https://api.groundstatefoundry.com/v1/models`.
+
+The full guide is [SKILL.md](skills/ground-state-foundry-voice/SKILL.md), also at
+[groundstatefoundry.com/skills.md](https://groundstatefoundry.com/skills.md) (human page:
+[groundstatefoundry.com/skills](https://groundstatefoundry.com/skills)). Its scripts:
+`scripts/gsf_stream.py` (v1 stream client) and `scripts/gsf_call_test.py` (v2 test call).
 
 ## Install
 
-**Any agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, …)** with [skills.sh](https://skills.sh):
+**Any agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, …)** with [skills.sh](https://skills.sh)
+(needs Node 22 or later):
 
 ```bash
 npx skills add Ground-State-Foundry/voice-skill
@@ -29,23 +41,24 @@ npx skills add Ground-State-Foundry/voice-skill
 /plugin install voice-models@ground-state-foundry
 ```
 
+Already installed? `/plugin marketplace update ground-state-foundry` picks up the new version.
+
 **Gemini CLI**, as an extension:
 
 ```bash
 gemini extensions install https://github.com/Ground-State-Foundry/voice-skill
 ```
 
-**By hand:** copy `skills/ground-state-foundry-voice-models` into `.claude/skills/`, `.agents/skills/` or
-`.gemini/skills/`.
+**By hand:** copy `skills/ground-state-foundry-voice` into `.claude/skills/`, `.agents/skills/` or `.gemini/skills/`.
 
-**No install:** tell your agent *"Read https://groundstatefoundry.com/models/skill.md and set me up with Ground State
-Foundry's voice models."*
+**No install:** tell your agent *"Read https://groundstatefoundry.com/skills.md and connect Ground State Foundry's
+voice products to my phone system."*
 
 ## MCP server
 
-`https://api.groundstatefoundry.com/mcp` (Streamable HTTP, no auth) explains the API to a model: the guide, the live
-models and prices, and the client script. It does not stream audio; the agent does that on your machine with the
-script. Listed in the [MCP Registry](https://registry.modelcontextprotocol.io) as
+`https://api.groundstatefoundry.com/mcp` (Streamable HTTP, no auth) explains the products to a model: the guide (the
+same file as `/skills.md`), the live models and prices, and both client scripts. It does not stream audio; the agent
+does that on your machine with the scripts. Listed in the [MCP Registry](https://registry.modelcontextprotocol.io) as
 `io.github.Ground-State-Foundry/voice-models`.
 
 ```bash
@@ -54,18 +67,19 @@ claude mcp add --transport http ground-state-foundry https://api.groundstatefoun
 
 ## Data and privacy
 
-Using the skill sends data only to Ground State Foundry, at two addresses:
+Using the skill sends data only to Ground State Foundry:
 
 - `api.groundstatefoundry.com`: sign-up (your email address), account, usage and credit requests, and the MCP server.
-- `stream.groundstatefoundry.com`: the audio you choose to stream, and the model's output coming back.
+- `stream.groundstatefoundry.com` and `edge.groundstatefoundry.com`: the audio you choose to stream, and what comes
+  back.
 
-Audio is processed in memory and never stored. We keep the account's email and a usage log (per stream: model,
+Audio is processed in memory and never stored. We keep the account's email and a usage log (per stream: product,
 options, seconds, cost; per request: time, endpoint, IP address, client name) for up to 400 days. Nothing is sent
-anywhere else, and the skill runs nothing in the background: the agent runs the script when you ask it to. Account
+anywhere else, and the skill runs nothing in the background: the agent runs the scripts when you ask it to. Account
 deletion: hello@groundstatefoundry.com.
 
 ## Contact
 
-hello@groundstatefoundry.com · more streams at once, on-premises deployment, other models.
+hello@groundstatefoundry.com · early access, more streams at once, a fixed SIP address, on-premises deployment.
 
-The skill files and client script are MIT licensed. The models run on our servers and are not part of this repository.
+The skill files and client scripts are MIT licensed. The models run on our servers and are not part of this repository.
