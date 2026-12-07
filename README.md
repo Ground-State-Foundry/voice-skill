@@ -12,10 +12,11 @@ from your AI agent. Audio goes in as it is spoken, and what each person should h
 | Call Translate | agent and customer each speak their own language, more than 70 languages | early access |
 | Lisn | AI voice agent on your website or phone line | early access |
 
-Connections: the v1 stream API (live, every account), and in early access the v2 session protocol, platform adapters
-(Twilio, Telnyx, Plivo, Vonage, Exotel, Asterisk, FreeSWITCH, Pipecat), a SIP extension on your PBX and a browser
-extension for web-based contact centres. Early-access products need your account switched on: write to
-hello@groundstatefoundry.com. Meanwhile, or without early access, prototype with the v1 stream API.
+Connections, live for every account: the v1 stream API, the v2 session protocol (the models and `echo`) and the
+WebSocket platform adapters (Twilio, Telnyx, Plivo, Vonage, Exotel, Asterisk WebSocket channel, FreeSWITCH
+mod_audio_fork; Pipecat over v2). Early access (email hello@groundstatefoundry.com): live accent conversion, Call
+Translate and Lisn on the phone. On request: Asterisk AudioSocket, a SIP extension on your PBX and a browser extension
+for web-based contact centres.
 
 Sign up with your email from the terminal and get **$20 of free credit** (90 days). Prices, per minute of audio, come
 live from `GET https://api.groundstatefoundry.com/v1/models`.
