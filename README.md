@@ -57,6 +57,8 @@ voice products to my phone system."*
 
 ## MCP server
 
+[![Ground State Foundry MCP connector](https://glama.ai/mcp/connectors/io.github.Ground-State-Foundry/voice-models/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.Ground-State-Foundry/voice-models)
+
 `https://api.groundstatefoundry.com/mcp` (Streamable HTTP, no auth) explains the products to a model: the guide (the
 same file as `/skills.md`), the live models and prices, and both client scripts. It does not stream audio; the agent
 does that on your machine with the scripts. Listed in the [MCP Registry](https://registry.modelcontextprotocol.io) as
