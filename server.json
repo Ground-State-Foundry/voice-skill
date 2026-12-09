@@ -8,7 +8,7 @@
     "source": "github"
   },
   "websiteUrl": "https://groundstatefoundry.com/skills",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "remotes": [
     {
       "type": "streamable-http",

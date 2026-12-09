@@ -1,10 +1,11 @@
 {
   "name": "ground-state-foundry-voice-models",
-  "version": "2.3.0",
+  "version": "2.3.1",
   "description": "Connect Ground State Foundry's real-time voice products to any phone system or app: Nearfield, Audio Upscaler, Ant Flash accent conversion in the same voice, live accent conversion on calls, Call Translate and the Lisn voice agent, over WebSocket, platform adapters, a SIP extension or a browser extension.",
   "mcpServers": {
     "ground-state-foundry": {
       "httpUrl": "https://api.groundstatefoundry.com/mcp"
     }
-  }
+  },
+  "contextFileName": "skills/ground-state-foundry-voice/SKILL.md"
 }

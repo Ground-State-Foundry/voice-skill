@@ -29,7 +29,7 @@ The full guide is [SKILL.md](skills/ground-state-foundry-voice/SKILL.md), also a
 ## Install
 
 **Any agent (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, …)** with [skills.sh](https://skills.sh)
-(needs Node 22 or later):
+(needs Node 20 or later):
 
 ```bash
 npx skills add Ground-State-Foundry/voice-skill
