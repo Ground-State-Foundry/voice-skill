@@ -76,10 +76,13 @@ Using the skill sends data only to Ground State Foundry:
 - `stream.groundstatefoundry.com` and `edge.groundstatefoundry.com`: the audio you choose to stream, and what comes
   back.
 
-Audio is processed in memory and never stored. We keep the account's email and a usage log (per stream: product,
-options, seconds, cost; per request: time, endpoint, IP address, client name) for up to 400 days. Nothing is sent
-anywhere else, and the skill runs nothing in the background: the agent runs the scripts when you ask it to. Account
-deletion: hello@groundstatefoundry.com.
+Every session is recorded (audio in and out, per leg) and belongs to your account: list, download and delete
+recordings with `GET`/`DELETE /v1/recordings` (section 10 of the skill), or opt a session out with `"store": false`.
+Deleted recordings are erased within 30 days. We never sell data; we may use it, anonymised, to improve our models.
+We also keep the account's email and a usage log (per stream: product, options, seconds, cost; per request:
+time, endpoint, IP address, client name) for up to 400 days. The skill runs nothing in the background: the agent runs
+the scripts when you ask it to. Account deletion: hello@groundstatefoundry.com. Data policy:
+https://groundstatefoundry.com/data-policy
 
 ## Contact
 
