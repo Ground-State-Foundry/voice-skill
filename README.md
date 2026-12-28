@@ -77,7 +77,7 @@ Using the skill sends data only to Ground State Foundry:
   back.
 
 Every session is recorded (audio in and out, per leg) and belongs to your account: list, download and delete
-recordings with `GET`/`DELETE /v1/recordings` (section 10 of the skill), or opt a session out with `"store": false`.
+recordings with `GET`/`DELETE /v1/recordings` (section 10 of the skill). Free-credit sessions are always recorded; paid accounts can opt a session out with `"store": false`.
 Deleted recordings are erased within 30 days. We never sell data; we may use it, anonymised, to improve our models.
 We also keep the account's email and a usage log (per stream: product, options, seconds, cost; per request:
 time, endpoint, IP address, client name) for up to 400 days. The skill runs nothing in the background: the agent runs
